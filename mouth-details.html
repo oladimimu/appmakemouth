@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mouth Details</title>
+    <link rel="stylesheet" href="mouth.css">
+    <link rel="stylesheet" href="mouth-details.css">
+    <link rel="stylesheet"href href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> 
+</head>
+<body>
+<div class="details-page">
+    <!-- ================= TOP ================= -->
+    <header class="details-header">
+        <a href="create-mouth.html"> <button class="back-btn" id="backBtn"><i class="fa-solid fa-arrow-left" style="color: rgb(250, 248, 254);"></i>Back</button></a>
+        <div class="header-actions">
+            <button class="details-action" id="shareBtn">
+                <i class="fa-solid fa-arrow-up-from-bracket"></i>Share</button>
+            <button class="details-action" id="copyLinkBtn">
+                <i class="fa-regular fa-copy"></i> Copy Link</button>
+        </div>
+    </header>
+    <!-- ================= MOUTH HEADER ================= -->
+    <section class="mouth-heading">
+        <div class="heading-top">
+            <div class="heading-badges">
+                <span class="category-badge" id="categoryBadge" style="font-size: 15px; border: 1px solid rgb(103, 101, 106); border-radius: 20px; background-color: rgb(11, 22, 34); color: white;">POLITICS</span>
+                <span class="status-badge open" id="statusBadge" style="border: none; background-color: rgb(21, 13, 30); color: white; font-size: 15px; border-radius: 20px;">OPEN</span>
+            </div>
+        </div>
+        <h1 id="mouthTitle">What is your mind</h1>
+        <div class="mouth-meta">
+          <span> <i class="fa-regular fa-flag" style="color: rgb(133, 131, 136);"></i>Created by <strong id="creatorName">username</strong></span>
+            <span>
+                <i class="fa-regular fa-calendar"></i>
+                <span id="createdDate">Date</span></span>
+            <div class="something">
+                <span><i class="fa-regular fa-clock" style="color: rgb(133, 131, 136);"></i>Ends in</span>
+                <span id="timeLeft">Loading...</span>
+            </div>
+        </div>
+    </section>
+    <!-- ================= MAIN GRID ================= -->
+    <main class="details-grid">
+        <!-- ================= LEFT COLUMN ================= -->
+        <div class="details-left">
+            <!-- LIVE POOL -->
+            <section class="details-card live-pool-card">
+                <div class="card-heading">
+                    <div>
+                        <small>LIVE POOL</small>
+                        <h2 id="livePool">  ₦0</h2>
+                        <p> Full mouth<strong id="fullMouthAmount"> ₦0</strong>at target</p>
+                    </div>
+                    <div class="pool-badges">
+                        <span class="pool-open" id="poolOpen">₦0open</span>
+                        <span class="filled-badge" id="filledBadge"> 0% filled</span>
+                    </div>
+                </div>
+                <div class="counter-side">
+                    <div class="counter-title">
+                        <strong>Counter side</strong>
+                        <span id="counterAmount">₦0 / ₦0
+                        </span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-bar"
+                             id="counterProgress">
+                        </div>
+                    </div>
+                    <div class="pool-progress">
+                        <div class="progress-track">
+                            <div class="progress-bar">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pool-bottom">
+                        <span>Creator<strong id="creatorStake">₦0</strong> locked </span>
+                        <span id="counterCount">  0 counters joined</span>
+                    </div>
+                </div>
+            </section>
+            <!-- PREDICTION DETAILS -->
+            <section class="details-card prediction-card">
+                <h2>
+                    <i style="color: rgb(63, 63, 111);" class="fa-solid fa-bullseye"></i>Prediction details
+                </h2>
+                <p class="description"
+                   id="mouthDescription">No description
+                </p>
+                <div class="prediction-tags">
+                    <span id="predictionCategory">POLITICS </span>
+                    <span id="predictionCurrency">₦ NGN</span>
+                    <span id="predictionOdds">1.2:1</span>
+                </div>
+                <div class="clone-section">
+                    <div>
+                        <strong>Want to create another?</strong>
+                        <p> Clone and customize</p>
+                    </div>
+                    <button class="clone-btn" id="cloneBtn"><i class="fa-regular fa-copy"></i>Clone</button>
+                </div>
+            </section>
+            <!-- STATISTICS -->
+            <section class="details-card statistics-card">
+                <h2>
+                    <i style="color: rgb(63, 63, 111);font-size: 25px;" class="fa-solid fa-chart-column"></i>Statistics</h2>
+                <div class="statistics-grid">
+                    <div class="stat-box">
+                        <span class="stat-icon">
+                            <i style="color: green;"  class="fa-solid fa-trophy"></i>
+                        </span>
+                        <div>
+                            <small> EST. PAYOUT POOL AFTER FEE</small>
+                            <strong id="estimatedPayout"> ₦0.00</strong>
+                        </div>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-icon green">
+                           <i class="fa-solid fa-user-group" style="color: rgb(145, 150, 90);"></i>
+                        </span>
+                        <div>
+                            <small>COUNTERS JOINED</small>
+                            <strong id="countersJoined"> 0</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <h3>TIMELINE</h3>
+                    <div class="timeline-row">
+                        <span>Created</span>
+                        <strong id="timelineCreated"> -</strong>
+                    </div>
+                    <div class="timeline-row">
+                        <span>Closes</span>
+                        <strong id="timelineCloses">-</strong>
+                    </div>
+                    <div class="timeline-row">
+                        <span>Earliest outcome</span>
+                        <strong id="timelineOutcome">-</strong>
+                    </div>
+                </div>
+                <div class="status-row">
+                    <span>Status</span>
+                    <strong id="bottomStatus">OPEN</strong>
+                </div>
+            </section>
+            <!-- CREATOR & COUNTERS -->
+            <section class="details-card creator-card">
+                <h2><i class="fa-solid fa-users"></i>Creator & counters</h2>
+                <div class="creator-row">
+                    <div>
+                        <small>CREATOR</small>
+                        <strong id="creatorDisplay">username</strong>
+                    </div>
+                    <strong id="creatorAmount">₦0.00</strong>
+                </div>
+                <div class="no-counters">
+                    <strong id="noCountersText">No counters yet</strong>
+                    <span>Be the first to counter this mouth.</span>
+                </div>
+            </section>
+            <!-- CHAT -->
+            <section class="details-card chat-card">
+                <h2>Chat (<span id="chatCount">0</span>)</h2>
+                <div class="chat-messages"id="chatMessages">
+                    <p>No messages yet. Start the conversation.</p>
+                </div>
+                <div class="chat-input">
+                    <input type="text" id="chatInput" placeholder="Type your message" maxlength="200">
+                    <span id="chatCounter"> 0/200 </span>
+                    <button id="sendMessageBtn"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            <section>
+        </div>
+        <!-- ================= RIGHT COLUMN ================= -->
+        <aside class="details-right">
+            <!-- YOUR MOUTH -->
+            <section class="details-card your-mouth-card">
+                <h2><i style="color: darkslateblue;" class="fa-solid fa-bullseye"></i>Your Mouth</h3>
+                <div class="your-mouth-box">
+                    <p class="your-mouth-label">
+                        <i class="fa-regular fa-flag"></i> You created this mouth</p>
+                    <div class="your-info">
+                        <span style="color: rgb(109, 146, 146);">Your stake</span>
+                        <strong id="yourStake">₦0.00 </strong>
+                    </div>
+                    <div class="your-info">
+                        <span style="color: rgb(109, 146, 146);">Role</span>
+                        <strong style="background-color: rgba(0, 255, 255, 0.255); border-radius: 20px; padding: 5px; font-size: 13px;" class="role-badge">MAKER </strong>
+                    </div>
+                    <div class="your-potential">
+                        <span style="color: rgb(143, 173, 173); font-size: 15px;">Potential win (if you win):</span>
+                        <strong style="color: rgb(92, 36, 145);" id="yourPotentialWin">₦0.00</strong>
+                    </div>
+                    <p style="color: rgb(143, 173, 173); font-size: 14px;" class="potential-note"> Based on expected mouth amount (EMA)for this mouth's status — not a final payout.</p>
+                </div>
+                <button class="edit-btn" id="editMouthBtn">Edit mouth</button>
+                <button class="cancel-mouth-btn"
+                        id="cancelMouthBtn"><i class="fa-solid fa-xmark"></i>  Cancel Mouth</button>
+            </section>
+            <!-- REFEREE SETTINGS -->
+            <section class="details-card referee-card">
+                <h2>Referee settings</h2>
+                <p>Assign a referee before anyone counters this mouth.</p>
+                <label>ASSIGN REFEREE</label>
+                <div class="referee-select">
+                    <input style="background-color: rgb(18, 17, 17); font-size: 16px; color: white;" type="text"id="refereeInput" placeholder= " Search referee by username" >
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <button id="saveRefereeBtn"
+                       class="save-referee-btn"> Save referee
+                </button>
+            </section>
+        </aside>
+    </main>
+    <script src="mouth-details.js"></script>
+</div>
+</body>
+</html>

@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Mouth</title>
+     <link rel="stylesheet" href="create-mouth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+</head>
+<body>
+<main class="create-page">
+    <!-- Back to Dashboard -->
+    <a href="mouth.html" class="back-dashboard"><i class="fa-solid fa-arrow-left"></i>Back to dashboard</a>
+    <!-- Main Create Mouth Card -->
+    <section class="create-card">
+        <!-- Create Mouth Header -->
+        <div class="create-header">
+            <h3>
+                <img src="mkm-favicon.png" alt="">
+                <span class="gradient-text">Create new mouth</span></h3>
+            <p>Set up your prediction and let others counter your stance.</p>
+        </div>
+        <!-- Create Mouth Form -->
+        <form id="createMouthForm">
+           <div class="form-Wallet">
+             <section class="form-section wallet-section">
+                <h3 class="section-title">
+                   <span><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#0000F5"><path d="M200-200v-560 560Zm0 80q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v100h-80v-100H200v560h560v-100h80v100q0 33-23.5 56.5T760-120H200Zm320-160q-33 0-56.5-23.5T440-360v-240q0-33 23.5-56.5T520-680h280q33 0 56.5 23.5T880-600v240q0 33-23.5 56.5T800-280H520Zm280-80v-240H520v240h280Zm-117.5-77.5Q700-455 700-480t-17.5-42.5Q665-540 640-540t-42.5 17.5Q580-505 580-480t17.5 42.5Q615-420 640-420t42.5-17.5Z"/></svg> Wallet &amp; category</span></h3>
+                <!-- Currency -->
+                <div class="form-field">
+                    <label for="currency"> Currency * </label>
+                    <div class="currency-value" id="currency">
+                        🇳🇬
+                        <span>NGN</span>
+                    </div>
+                </div>
+                <!-- Category -->
+                <div class="form-field">
+                    <label for="category">Category</label>
+                    <select class="text-field" id="category" name="category">
+                        <option value="">Select category</option>
+                        <option value="Sports">SPORTS</option>
+                        <option value="Politics">POLITICS</option>
+                        <option value="Entertainment">ENTERTAINMENT</option>
+                        <option value="Technology">TECHNOLOGY</option>
+                        <option value="Business">BUSINESS</option>
+                        <option value="Other">OTHER</option>
+                    </select>
+                </div>
+            </section>
+           </div>
+
+           <div class="prediction-file">
+             <section class="form-section">
+                <h2 class="your-prediction"> <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#0000F5"><path d="M320-240h320v-80H320v80Zm0-160h320v-80H320v80ZM240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h320l240 240v480q0 33-23.5 56.5T720-80H240Zm280-520v-200H240v640h480v-440H520ZM240-800v200-200 640-640Z"/></svg> Your prediction</h2>
+                <!-- Title -->
+                <div class="form-field">
+                    <label for="title" style="margin-top: 17px; margin-left: 19px; font-size: 17px;"> Title *</label>
+                    <input type="text" id="title"name="title"placeholder="e.g., Rain would not fall in Lagos for the whole July">
+                </div>
+                <!-- Description -->
+                <div class="form-field">
+                    <label for="description" style="margin-top: 20px; margin-left: 10px;"> Description *</label>
+                    <textarea id="description" name="description"rows="5" placeholder="Detailed explanation of the event andconditions"></textarea>
+                </div>
+            </section>
+           </div>
+       
+            <section class="form-section">
+                <div class="section-row1">
+                    <h3 style="margin-left: 30px;"><i class="fa-solid fa-chart-line" style="color: rgb(126, 89, 238);"></i> <span style="color: rgb(126, 89, 238); " >Stake &amp; odds</span></h3>
+                    <div class="form-row">
+                        <!-- Stake -->
+                        <div class="form-field">
+                            <label for="stake">Stake amount *</label>
+                            <span class="bonus"> Available <span style="color: #fff;">₦30M </span> + ₦500 bonus</span>
+                            <div class="input-with-symbol">
+                                <span>₦</span>
+                                <input type="number"id="stake"name="stake"placeholder="500"min="1">
+                            </div>
+                            <p style="color: #8f9aaa; margin-left: 10px; margin: 10px;">Minimum stake ₦100.00</p>
+                        </div>
+                        <!-- Odds -->
+                        <div class="form-field">
+                            <label for="odds">Odds(O)*
+                                <svg  xmlns="http://www.w3.org/2000/svg"  height="24px"  viewBox="0 -960 960 960"  width="24px" fill="#EFEFEF">
+                                    <path d="M440-280h80v-240h-80v240Zm68.5-331.5Q520-623 520-640t-11.5-28.5Q497-680 480-680t-28.5 11.5Q440-657 440-640t11.5 28.5Q463-600 480-600t28.5-11.5ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"/></svg>
+                            </label>
+                            <input type="number" id="odds"name="odds"  placeholder="1.5" min="1" step="0.1">
+                            <span> Must be at least 1.2  </span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Calculated values -->
+                <div class="calculated-values" id="calculatedValues">
+                    <h3>Calculated values</h3>
+                    <div class="calculated-grid">
+                        <div class="calculated-item">
+                            <span>Your stake</span>
+                            <strong id="calculatedStake">₦0.00</strong>
+                        </div>
+                        <div class="calculated-item">
+                            <span>Platform fee (1.10% of EMA)</span>
+                            <strong class="fee" id="platformFee">-₦0.00</strong>
+                        </div>
+                        <div class="calculated-item">
+                            <span>Potential return if you win</span>
+                            <strong class="blue-value" id="potentialReturn">₦0.00</strong>
+                        </div>
+                        <div class="calculated-item">
+                            <span>Total counter-mouth needed</span>
+                            <strong class="blue-value" id="counterMouthNeeded">
+                                ₦0.00
+                            </strong>
+                        </div>
+                        <div class="calculated-item">
+                            <span>Expected mouth amount (EMA)</span>
+                            <strong id="expectedAmount">₦0.00</strong>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="form-section participation-section">
+                <h3 class="section-title">
+                    <span class="section-icon"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2854C5"><path d="M40-160v-112q0-34 17.5-62.5T104-378q62-31 126-46.5T360-440q66 0 130 15.5T616-378q29 15 46.5 43.5T680-272v112H40Zm720 0v-120q0-44-24.5-84.5T666-434q51 6 96 20.5t84 35.5q36 20 55 44.5t19 53.5v120H760ZM247-527q-47-47-47-113t47-113q47-47 113-47t113 47q47 47 47 113t-47 113q-47 47-113 47t-113-47Zm466 0q-47 47-113 47-11 0-28-2.5t-28-5.5q27-32 41.5-71t14.5-81q0-42-14.5-81T544-792q14-5 28-6.5t28-1.5q66 0 113 47t47 113q0 66-47 113ZM120-240h480v-32q0-11-5.5-20T580-306q-54-27-109-40.5T360-360q-56 0-111 13.5T140-306q-9 5-14.5 14t-5.5 20v32Zm296.5-343.5Q440-607 440-640t-23.5-56.5Q393-720 360-720t-56.5 23.5Q280-673 280-640t23.5 56.5Q327-560 360-560t56.5-23.5ZM360-240Zm0-400Z"/></svg>Participation</span> 
+                </h3>
+                <!-- Referee -->
+                <div class="form-field referee-field">
+                    <label> Referee (optional)<span class="help-icon">?</span> </label>
+                    <div class="referee-select"id="refereeSelect">
+                        <div class="referee-selected"  id="refereeSelected">
+                            <span> Search referee by username</span>
+                            <span class="dropdown-arrow">⌄</span>
+                        </div>
+                        <div class="referee-dropdown"  id="refereeDropdown">
+                            <div class="referee-search">
+                                <span class="search-icon">⌕
+                                </span>
+                                <input type="text" id="refereeSearch" placeholder="Search referee by username">
+                            </div>
+                            <div class="referee-message">
+                                Type at least 3 characters to search
+                            </div>
+                        </div>
+                    </div>
+                    <small>Referee cannot be you or a participant.You can update this later as creator. </small>
+                </div>
+                <!-- Multiple Joiners -->
+                <div class="joiners-box">
+                    <label class="toggle-container">
+                        <input type="checkbox"id="multipleJoiners">
+                        <span class="toggle">
+                            <!-- <span class="toggle-circle"><i class="fa-solid fa-toggle-on" style="color: rgb(177, 151, 252); width: 50px; height: 50px; font-size: large;"></i></span> -->
+                        </span>
+                        <span class="toggle-text"><h4> Allow multiple joiners</h4>
+                            <br>
+                            <small style="color: #8f9aaa;"> Let more than one person counter this mouth with split stakes.</small>
+                        </span>
+                    </label>
+                </div>
+                <!-- Tags -->
+                <div class="tags-section">
+                    <h3> <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2854C5"><path d="M856-390 570-104q-12 12-27 18t-30 6q-15 0-30-6t-27-18L103-457q-11-11-17-25.5T80-513v-287q0-33 23.5-56.5T160-880h287q16 0 31 6.5t26 17.5l352 353q12 12 17.5 27t5.5 30q0 15-5.5 29.5T856-390ZM513-160l286-286-353-354H160v286l353 354ZM260-640q25 0 42.5-17.5T320-700q0-25-17.5-42.5T260-760q-25 0-42.5 17.5T200-700q0 25 17.5 42.5T260-640Zm220 160Z"/></svg> Tags (optional, max 5)</h3>
+                    <p>Each tag can be up to 20 characters.</p>
+                    <div id="tagsContainer">
+                        <div class="tag-row">
+                            <input type="text" placeholder="Tag 1" maxlength="">
+                            <button type="button"class="remove-tag">×</button>
+                        </div>
+                    </div>
+                    <button type="button"class="add-tag"id="addTag">
+                        <span>+</span> Add tag
+                    </button>
+                </div>
+            </section>
+            <section class="form-section timing-section">
+                <h2 class="section-title">📅 Timing
+                    <span class="help-icon"> ?</span>
+                </h2>
+                <div class="form-row">
+                    <!-- Counter Deadline -->
+                    <div class="form-field">
+                        <label for="counterDeadline">Counter deadline *</label>
+                        <small>Deadline for others to counter this mouth.</small>
+                        <select id="counterDeadline">
+                            <option value="1d"> 24 hours </option>
+                            <option value="3d">3 days</option>
+                            <option value="7d">7 days</option>
+                            <option value="14d"> Custom Date &amp; Time</option>
+                        </select>
+                    </div>
+                    <!-- Earliest Outcome -->
+                    <div class="form-field">
+                        <label for="earliestOutcome">Earliest outcome (optional)</label>
+                        <small>When the result isn't knowable yetat the counter deadline.</small>
+                        <div class="datetime-picker">
+                            <button type="button"class="datetime-input"id="datetimeButton">
+                                <span id="datetimeText"> Select date &amp; time</span>
+                                <span> 📅 </span>
+                            </button>
+                            <div class="datetime-dropdown"id="datetimeDropdown">
+                                <div class="calendar-header">
+                                    <button type="button"  id="prevMonth"> ‹</button>
+                                    <strong id="monthYear"></strong>
+                                    <button type="button" id="nextMonth"> ›</button>
+                                </div>
+                                <div class="calendar-weekdays">
+                                    <span>Su</span>
+                                    <span>Mo</span>
+                                    <span>Tu</span>
+                                    <span>We</span>
+                                    <span>Th</span>
+                                    <span>Fr</span>
+                                    <span>Sa</span>
+                                </div>
+                                <div class="calendar-days"id="calendarDays"></div>
+                                <div class="time-picker">
+                                    <select id="hourSelect">
+                                        <option value=""> Hour</option>
+                                    </select>
+                                    <select id="minuteSelect">
+                                        <option value="">Minute</option>
+                                    </select>
+                                    <select id="ampmSelect">
+                                        <option value="AM"> AM </option>
+                                        <option value="PM">PM</option>
+                                    </select>
+                                </div>
+                                <div class="calendar-footer">
+                                    <button type="button"  id="clearDate">  Clear</button>
+                                    <button type="button" id="todayDate" >Today</button>
+                                </div>
+                            </div>
+                            <!-- Value collected by JavaScript -->
+                            <input type="hidden" id="earliestOutcome" name="earliestOutcome">
+                        </div>
+                    </div>
+                </div>
+                <p class="timing-info">At least 10 minutes from now ·Timezone: Africa/Douala </p>
+            </section>
+            <section class="resolution-policy">
+                <label class="policy-check">
+                    <input type="checkbox"id="policy"name="policy">
+                    <span class="check-circle"></span>
+                    <div class="policy-content">
+                        <strong>I accept the mouth resolution policy</strong>
+                        <p>
+                            After counters close — or at earliest
+                            outcome if set — participants must return
+                            and consent (confirm win or lose). If
+                            consent isn't reached before the consent
+                            deadline, the case is escalated. With a
+                            referee, their decision is binding;
+                            otherwise admin may decide. By creating
+                            this mouth, I accept this process.</p>
+                    </div>
+                </label>
+            </section>
+            <div class="form-actions">
+                <button type="button" class="cancel-btn" id="cancelMouth"> Cancel</button>
+                <button type="submit"class="publish-btn" id="publishMouth"><a href="mouth-details.html">Publish mouth</a></button>
+            </div>
+        </form>
+    </section>
+</main>
+<script>
+    const refereeSelected = document.getElementById("refereeSelected");
+    const refereeDropdown = document.getElementById("refereeDropdown");
+    if (refereeSelected && refereeDropdown) {
+        refereeSelected.addEventListener("click", function () {
+            refereeDropdown.classList.toggle("show");
+        });
+    }
+/* Close referee dropdown when clicking outside */
+    document.addEventListener("click", function (event) {
+        const refereeSelect = document.getElementById("refereeSelect");
+        if (
+            refereeSelect &&
+            !refereeSelect.contains(event.target)
+        ) {
+            refereeDropdown.classList.remove("show");
+        }
+    });
+/* <=========================>
+   REFEREE SEARCH.
+<=========================> */
+    const refereeSearch = document.getElementById("refereeSearch");
+    if (refereeSearch) {
+        refereeSearch.addEventListener("input", function () {
+            const value = refereeSearch.value.trim();
+            const message =
+                document.querySelector(".referee-message");
+            if (value.length < 3) {
+                message.textContent ="Type at least 3 characters to search";
+            } else {
+                message.textContent ="No referees found";
+            }
+        });
+    }
+/* <=========================>
+   MULTIPLE JOINERS.
+<=========================> */
+    const multipleJoiners =
+        document.getElementById("multipleJoiners");
+    if (multipleJoiners) {
+        multipleJoiners.addEventListener("change", function () {
+            if (multipleJoiners.checked) {
+                console.log("Multiple joiners: ON");
+            } else {
+                console.log("Multiple joiners: OFF");
+            }
+        });
+    }
+/* <=========================>
+   TAGS
+<=========================> */
+    const tagsContainer =
+        document.getElementById("tagsContainer");
+    const addTagButton =
+        document.getElementById("addTag");
+    if (tagsContainer && addTagButton) {
+        addTagButton.addEventListener("click", function () {
+            const tagRows =
+                tagsContainer.querySelectorAll(".tag-row");
+            const tagCount = tagRows.length;
+            /* Maximum 5 tags */
+            if (tagCount >= 5) {
+                addTagButton.classList.add("disabled");
+                return;
+            }
+            /* Create new tag */
+            const newTagNumber = tagCount + 1;
+            const newTagRow =
+                document.createElement("div");
+            newTagRow.className = "tag-row";
+            newTagRow.innerHTML = `
+                <input type="text"placeholder="Tag ${newTagNumber}"maxlength="10">
+                <button type="button" class="remove-tag"> × </button>`;
+            tagsContainer.appendChild(newTagRow);
+            /* Remove tag */
+            const removeButton =
+                newTagRow.querySelector(".remove-tag");
+            removeButton.addEventListener("click", function () {
+                newTagRow.remove();
+                updateTagPlaceholders();
+            });
+            updateTagPlaceholders();
+        });
+    }
+
+/* <=========================>
+   
+<=========================> */
+    function updateTagPlaceholders() {
+        const tagRows =
+            document.querySelectorAll("#tagsContainer .tag-row");
+        tagRows.forEach(function (row, index) {
+            const input =
+                row.querySelector("input");
+            input.placeholder =
+                `Tag ${index + 1}`;
+        });
+
+        if (tagRows.length < 5) {
+            addTagButton.classList.remove("disabled");
+        }
+    }
+
+    document.addEventListener("click", function (event) {
+        if (
+            event.target.classList.contains("remove-tag")
+        ) {
+            const row =
+                event.target.closest(".tag-row");
+            if (row) {
+                row.remove();
+                updateTagPlaceholders();
+
+            }
+        }
+    });
+// Policy + Publish button
+    const policy = document.getElementById("policy");
+    const publishMouth = document.getElementById("publishMouth");
+
+    publishMouth.disabled = true;
+
+    policy.addEventListener("change", function () {
+        publishMouth.disabled = !this.checked;
+    });
+
+
+    // Your existing Publish Mouth code
+    publishMouth.addEventListener("click", function (e) {
+        // ...
+    });
+    // caledar
+    // <===============================>
+    // EARLIEST OUTCOME DATE PICKER
+    // <===============================>
+
+    const datetimeButton = document.getElementById("datetimeButton");
+    const datetimeDropdown = document.getElementById("datetimeDropdown");
+    const datetimeText = document.getElementById("datetimeText");
+
+    const calendarDays = document.getElementById("calendarDays");
+    const monthYear = document.getElementById("monthYear");
+
+    const prevMonth = document.getElementById("prevMonth");
+    const nextMonth = document.getElementById("nextMonth");
+
+    const hourSelect = document.getElementById("hourSelect");
+    const minuteSelect = document.getElementById("minuteSelect");
+    const ampmSelect = document.getElementById("ampmSelect");
+
+    const clearDate = document.getElementById("clearDate");
+    const todayDate = document.getElementById("todayDate");
+
+    const earliestOutcome = document.getElementById("earliestOutcome");
+
+    let selectedDate = null;
+    let currentMonth = new Date();
+
+
+    // Open / close calendar
+    datetimeButton.addEventListener("click", function () {
+        datetimeDropdown.classList.toggle("show");
+    });
+
+
+    // Create hours
+    for (let hour = 1; hour <= 12; hour++) {
+
+        const option = document.createElement("option");
+
+        option.value = hour;
+        option.textContent = String(hour).padStart(2, "0");
+
+        hourSelect.appendChild(option);
+    }
+
+
+    // Create minutes
+    for (let minute = 0; minute < 60; minute += 5) {
+
+        const option = document.createElement("option");
+
+        option.value = minute;
+        option.textContent = String(minute).padStart(2, "0");
+
+        minuteSelect.appendChild(option);
+    }
+
+    // Draw calendar
+    function renderCalendar() {
+
+        calendarDays.innerHTML = "";
+
+        const year = currentMonth.getFullYear();
+        const month = currentMonth.getMonth();
+
+        const firstDay = new Date(year, month, 1).getDay();
+        const lastDate = new Date(year, month + 1, 0).getDate();
+
+        monthYear.textContent =
+            new Date(year, month).toLocaleString("default", {
+                month: "long",
+                year: "numeric"
+            });
+
+
+        // Empty spaces before first day
+        for (let i = 0; i < firstDay; i++) {
+
+            const empty = document.createElement("span");
+
+            calendarDays.appendChild(empty);
+        }
+
+
+        // Create days
+        for (let day = 1; day <= lastDate; day++) {
+
+            const dayButton = document.createElement("button");
+
+            dayButton.type = "button";
+            dayButton.textContent = day;
+
+
+            dayButton.addEventListener("click", function () {
+
+                selectedDate = new Date(year, month, day);
+
+                document
+                    .querySelectorAll(".calendar-days button")
+                    .forEach(btn => btn.classList.remove("selected"));
+
+                dayButton.classList.add("selected");
+
+                updateDateTime();
+
+            });
+
+
+            calendarDays.appendChild(dayButton);
+        }
+    }
+
+
+    // Previous month
+    prevMonth.addEventListener("click", function () {
+
+        currentMonth.setMonth(currentMonth.getMonth() - 1);
+        renderCalendar();
+
+    });
+
+    // Next month
+    nextMonth.addEventListener("click", function () {
+
+        currentMonth.setMonth(currentMonth.getMonth() + 1);
+
+        renderCalendar();
+
+    });
+    // Update selected date and time
+    function updateDateTime() {
+
+        if (!selectedDate) return;
+
+        if (!hourSelect.value || !minuteSelect.value) {
+            return;
+        }
+
+        let hour = Number(hourSelect.value);
+        const minute = Number(minuteSelect.value);
+
+        if (ampmSelect.value === "PM" && hour !== 12) {
+            hour += 12;
+        }
+
+        if (ampmSelect.value === "AM" && hour === 12) {
+            hour = 0;
+        }
+        selectedDate.setHours(hour);
+        selectedDate.setMinutes(minute);
+        const formatted =
+            selectedDate.toLocaleString("en-GB", {
+                day: "2-digit",
+                month: "short",
+                year: "numeric",
+                hour: "2-digit",
+                minute: "2-digit"
+            });
+        datetimeText.textContent = formatted;
+
+
+        // Save value for the form
+        earliestOutcome.value =
+            selectedDate.toISOString().slice(0, 16);
+    }
+    // When time changes
+    hourSelect.addEventListener("change", updateDateTime);
+    minuteSelect.addEventListener("change", updateDateTime);
+    ampmSelect.addEventListener("change", updateDateTime);
+
+
+    // Clear
+    clearDate.addEventListener("click", function () {
+
+        selectedDate = null;
+
+        datetimeText.textContent = "Select date & time";
+
+        earliestOutcome.value = "";
+
+        hourSelect.value = "";
+        minuteSelect.value = "";
+
+        document
+            .querySelectorAll(".calendar-days button")
+            .forEach(btn => btn.classList.remove("selected"));
+
+    });
+    // Today
+    todayDate.addEventListener("click", function () {
+
+        const now = new Date();
+
+        selectedDate = new Date(now);
+
+        currentMonth = new Date(now);
+
+        renderCalendar();
+
+        datetimeText.textContent =
+            now.toLocaleString("en-GB", {
+                day: "2-digit",
+                month: "short",
+                year: "numeric"
+            });
+    });
+    // Start calendar
+    renderCalendar();
+    // <===========>
+    // old calculateMouthValues
+    // <===========>
+
+    const stakeInput = document.getElementById("stake");
+    const oddsInput = document.getElementById("odds");
+
+    const calculatedValues =
+        document.getElementById("calculatedValues");
+
+    const calculatedStake =
+        document.getElementById("calculatedStake");
+
+    const platformFee =
+        document.getElementById("platformFee");
+
+    const potentialReturn =
+        document.getElementById("potentialReturn");
+
+    const counterMouthNeeded =
+        document.getElementById("counterMouthNeeded");
+
+    const expectedAmount =
+        document.getElementById("expectedAmount");
+
+
+    function calculateMouthValues() {
+
+        const stake = Number(stakeInput.value);
+        const odds = Number(oddsInput.value);
+
+        // Nothing typed yet
+        if (!stake || stake <= 0) {
+            calculatedValues.classList.remove("show");
+            return;
+        }
+
+        // Show calculator
+        calculatedValues.classList.add("show");
+
+        // Expected Mouth Amount
+        const ema = stake * odds;
+
+        // Platform fee = 1.10% of EMA
+        const fee = ema * 0.011;
+
+        // Potential return after platform fee
+        const returnAmount = ema - fee;
+
+        // Counter mouth needed
+        const counterNeeded = ema - stake;
+        calculatedStake.textContent =
+            `₦${stake.toFixed(2)}`;
+
+        expectedAmount.textContent =
+            `₦${ema.toFixed(2)}`;
+
+        platformFee.textContent =
+            `-₦${fee.toFixed(2)}`;
+
+        potentialReturn.textContent =
+            `₦${returnAmount.toFixed(2)}`;
+
+        counterMouthNeeded.textContent =
+            `₦${counterNeeded.toFixed(2)}`;
+    }
+    // Calculate while typing
+    stakeInput.addEventListener(
+        "input",
+        calculateMouthValues
+    );
+    oddsInput.addEventListener(
+        "input",
+        calculateMouthValues
+    );
+    // <=======================>
+    // createmouths and submit
+    // <======================>
+    const createMouthForm = document.getElementById("createMouthForm");
+    createMouthForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const category = document.getElementById("category").value;
+        const title = document.getElementById("title").value;
+        const description = document.getElementById("description").value;
+        const stake = document.getElementById("stake").value;
+        const odds = document.getElementById("odds").value;
+        const referee = document.getElementById("refereeSearch").value;
+        const multipleJoiners =
+            document.getElementById("multipleJoiners").checked;
+        const tagInputs = document.querySelectorAll("#tagsContainer input");
+        const tags = Array.from(tagInputs)
+            .map(input => input.value.trim())
+            .filter(tag => tag !== "");
+        console.log({
+            category,
+            title,
+            description,
+            stake,
+            odds,
+            referee,
+            multipleJoiners,
+            tags
+        });
+    const counterDeadlineValue =
+        document.getElementById("counterDeadline").value;  
+            let counterDeadline = "";
+            if (counterDeadlineValue) {
+                const match = counterDeadlineValue.match(/^(\d+)([hd])$/);
+                if (match) {
+                    const amount = Number(match[1]);
+                    const unit = match[2];
+                    const deadline = new Date();
+                    if (unit === "h") {
+                        deadline.setHours(deadline.getHours() + amount);
+                    }
+                    if (unit === "d") {
+                        deadline.setDate(deadline.getDate() + amount);
+                    }
+                    counterDeadline = deadline.toISOString();
+                }
+            }
+    const earliestOutcome =
+        document.getElementById("earliestOutcome").value;
+    const policy =
+        document.getElementById("policy").checked;
+        const ema = Number(stake) * Number(odds);
+        const fee = ema * 0.011;
+        const potentialReturnValue = ema - fee;
+        const counterNeeded = ema - Number(stake);
+        const mouth = {
+            category: category,
+            title: title,
+            description: description,
+            stake: stake,
+            odds: odds,
+            referee: referee,
+            multipleJoiners: multipleJoiners,
+            creator: "Beyond",
+            tags: tags,
+            counterDeadline: counterDeadline,
+            earliestOutcome: earliestOutcome,
+            policy: policy,
+            expectedAmount: ema,
+            platformFee: fee,
+            potentialReturn: potentialReturnValue,
+            counterMouthNeeded: counterNeeded
+        };
+    console.log("Mouth data:", mouth);
+
+    let mouths = JSON.parse(localStorage.getItem("mouths")) || [];
+    mouths.push(mouth);
+    localStorage.setItem("mouths", JSON.stringify(mouths));
+    console.log("Mouth saved!", mouth);
+    createMouthForm.reset();
+    document.getElementById("tagsContainer").innerHTML = "";
+    document.getElementById("calculatedValues")
+        .classList.remove("show");
+    });
+</script>
+</body>
+</html>
